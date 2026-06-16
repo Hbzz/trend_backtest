@@ -1,0 +1,33 @@
+{
+  "initial_cash": 200000.0,
+  "final_asset": 186521.573426,
+  "total_return": -0.06739213287000001,
+  "annual_return": -0.21147936110408316,
+  "max_drawdown": -0.0971863535542038,
+  "trade_count": 1,
+  "win_rate": 0.0,
+  "profit_loss_ratio": null,
+  "avg_holding_days": 6.0,
+  "max_trade_profit": -13478.426573999997,
+  "max_trade_loss": -13478.426573999997,
+  "signal_stats": {
+    "B1": {
+      "trade_count": 1,
+      "win_rate": 0.0,
+      "avg_pnl_pct": -0.2705441329592401,
+      "total_pnl": -13478.426573999997
+    },
+    "B2": {
+      "trade_count": 0,
+      "win_rate": null,
+      "avg_pnl_pct": null,
+      "total_pnl": 0.0
+    },
+    "B3": {
+      "trade_count": 0,
+      "win_rate": null,
+      "avg_pnl_pct": null,
+      "total_pnl": 0.0
+    }
+  }
+}

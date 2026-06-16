@@ -1,0 +1,2 @@
+﻿code,name,buy_date,buy_price,buy_signal,sell_date,sell_price,sell_signal,shares,pnl,pnl_pct,holding_days,buy_cost_per_share,sell_commission,stamp_tax
+000001,SampleTrend,2024-03-02,16.06605,B1,2024-03-08,11.73825,S2,3100,-13478.426573999997,-0.2705441329592401,6,16.070869815000002,10.916572500000001,36.388575
